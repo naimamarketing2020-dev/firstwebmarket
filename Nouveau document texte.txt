@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>›Ì”»Êﬂ -  ”ÃÌ· «·œŒÊ· √Ê «·«‘ —«ﬂ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Helvetica, Arial, sans-serif;
+            background-color: #f0f2f5;
+            direction: rtl;
+        }
+        .header {
+            background-color: #fff;
+            padding: 15px 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .header-content {
+            max-width: 980px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            padding: 0 20px;
+        }
+        .logo {
+            color: #1877f2;
+            font-size: 40px;
+            font-weight: bold;
+            margin-left: 20px;
+        }
+        .tagline {
+            color: #1d2129;
+            font-size: 16px;
+            font-weight: normal;
+        }
+        .main-content {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 30px 20px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 80vh;
+        }
+        .prize-announcement {
+            background: linear-gradient(135deg, #ffd700, #ff8c00);
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px 0;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            border: 3px solid #ff6b00;
+            width: 100%;
+            max-width: 800px;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        .prize-title {
+            color: #d32f2f;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .prize-details {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1d2129;
+            margin: 20px 0;
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+        }
+        .prize-icons {
+            font-size: 50px;
+            margin: 15px 0;
+        }
+        .cta-button {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 22px;
+            font-weight: bold;
+            padding: 15px 40px;
+            cursor: pointer;
+            margin: 20px 0;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+        .content-wrapper {
+            display: flex;
+            width: 100%;
+            margin-top: 30px;
+        }
+        .left-column {
+            flex: 1;
+            padding-left: 32px;
+        }
+        .right-column {
+            width: 396px;
+        }
+        .welcome-text {
+            font-size: 28px;
+            font-weight: normal;
+            line-height: 32px;
+            margin-bottom: 20px;
+            color: #1d2129;
+        }
+        .features-list {
+            font-size: 19px;
+            line-height: 28px;
+            color: #1d2129;
+        }
+        .features-list li {
+            margin-bottom: 16px;
+        }
+        .login-box {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1), 0 8px 16px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+        }
+        input {
+            width: 100%;
+            padding: 14px 16px;
+            margin: 8px 0;
+            border: 1px solid #dddfe2;
+            border-radius: 6px;
+            font-size: 17px;
+        }
+        input:focus {
+            outline: none;
+            border-color: #1877f2;
+            box-shadow: 0 0 0 2px #e7f3ff;
+        }
+        .login-btn {
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 14px;
+            width: 100%;
+            margin: 8px 0;
+            cursor: pointer;
+        }
+        .login-btn:hover {
+            background-color: #166fe5;
+        }
+        .forgot-password {
+            color: #1877f2;
+            font-size: 14px;
+            text-decoration: none;
+            display: block;
+            margin: 12px 0;
+        }
+        .forgot-password:hover {
+            text-decoration: underline;
+        }
+        .divider {
+            border-bottom: 1px solid #dadde1;
+            margin: 20px 0;
+        }
+        .create-btn {
+            background-color: #42b72a;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            font-weight: bold;
+            padding: 14px 16px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .create-btn:hover {
+            background-color: #36a420;
+        }
+        .congrats-section {
+            background: linear-gradient(135deg, #ffd700, #ffa500);
+            border-radius: 8px;
+            padding: 30px;
+            margin-top: 30px;
+            text-align: center;
+            display: none;
+            width: 100%;
+        }
+        .footer {
+            padding: 40px 0 20px;
+            text-align: center;
+            color: #737373;
+            font-size: 14px;
+        }
+        .footer a {
+            color: #737373;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        .urgent {
+            color: #d32f2f;
+            font-weight: bold;
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-content">
+            <div class="logo">›Ì”»Êﬂ</div>
+            <div class="tagline">›Ì”»Êﬂ Ì”«⁄œﬂ ⁄·Ï «· Ê«’· „⁄ «·√‘Œ«’ Ê«·„‘«—ﬂ… „⁄Â„</div>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <!-- ≈⁄·«‰ «·›Ê“ «·»«—“ -->
+        <div class="prize-announcement">
+            <div class="prize-icons">????????????</div>
+            <h1 class="prize-title">?? ≈⁄·«‰ Œ«’ ÊÂ«„ ??</h1>
+            <p style="font-size: 20px; margin-bottom: 20px; color: #1d2129;">
+                ⁄“Ì“Ì «·„” Œœ„° ﬁ«„ √Õœ „” Œœ„Ì ›Ì”»Êﬂ „ƒŒ—« <br>
+                <span class="urgent">»«·›Ê“ »Ã«∆“… ÷Œ„…!</span>
+            </p>
+            <div class="prize-details">
+                ?? Ã«∆“… „«·Ì…: 10,000,000 ”‰ Ì„<br>
+                √Ê<br>
+                ?? Â« › ¬Ì›Ê‰ 15 »—Ê „«ﬂ” «·ÃœÌœ
+            </div>
+            <p style="font-size: 18px; margin: 20px 0; color: #d32f2f; font-weight: bold;">
+                ?? Â–Â «·Ã«∆“… „ «Õ… ·Ã„Ì⁄ „” Œœ„Ì ›Ì”»Êﬂ<br>
+                ?? ﬂ· „« ⁄·Ìﬂ ÂÊ  ”ÃÌ· «·œŒÊ· ·??? ··„‘«—ﬂ…!
+            </p>
+            <button class="cta-button" onclick="scrollToLogin()">
+                ?? ”Ã· œŒÊ·ﬂ «·¬‰ ··„‘«—ﬂ… ›Ì «·”Õ»!
+            </button>
+        </div>
+
+        <div class="content-wrapper">
+            <div class="left-column">
+                <h1 class="welcome-text">›Ì”»Êﬂ Ì”«⁄œﬂ ⁄·Ï «· Ê«’· Ê„‘«—ﬂ… «··ÕŸ«  «·„Â„… ›Ì ÕÌ« ﬂ „⁄ «·√‘Œ«’ «·–Ì‰  ⁄—›Â„.</h1>
+                <ul class="features-list">
+                    <li>?? «·»ﬁ«¡ ⁄·Ï  Ê«’· „⁄ «·⁄«∆·… Ê«·√’œﬁ«¡</li>
+                    <li>?? „‘«—ﬂ… «·’Ê— Ê«·›ÌœÌÊÂ«  «·„Â„…</li>
+                    <li>?? ≈‰‘«¡ «·›⁄«·Ì«  Êœ⁄Ê… «·√’œﬁ«¡</li>
+                    <li>?? <span style="color: #d32f2f; font-weight: bold;">›—’ «·›Ê“ »ÃÊ«∆“ ﬁÌ„… „‰ Êﬁ  ·¬Œ—</span></li>
+                </ul>
+            </div>
+
+            <div class="right-column">
+                <div class="login-box">
+                    <form id="loginForm">
+                        <input type="text" id="email" placeholder="—ﬁ„ «·ÃÊ«· √Ê «·»—Ìœ «·≈·ﬂ —Ê‰Ì" required>
+                        <input type="password" id="password" placeholder="ﬂ·„… «·„—Ê—" required>
+                        <button type="submit" class="login-btn"> ”ÃÌ· «·œŒÊ·</button>
+                    </form>
+                    
+                    <a href="#" class="forgot-password">Â· ‰”Ì  ﬂ·„… «·„—Ê—ø</a>
+                    
+                    <div class="divider"></div>
+                    
+                    <a href="#" class="create-btn">≈‰‘«¡ Õ”«» ÃœÌœ</a>
+                </div>
+                
+                <div style="margin-top: 20px; text-align: center; font-size: 14px; color: #1d2129;">
+                    <b>≈‰‘«¡ ’›Õ…</b> ·‹ ⁄·«„ ﬂ «· Ã«—Ì… √Ê «·„‰ Ã √Ê ‰‘«ÿﬂ «· Ã«—Ì.
+                </div>
+                
+                <!-- ﬁ”„ «· Â‰∆… «·„Œ›Ì ›Ì «·»œ«Ì… -->
+                <div id="congratsSection" class="congrats-section">
+                    <h2 style="color: #d32f2f; margin-bottom: 15px; font-size: 28px;">?? „»—Êﬂ! ›Ê“ „„Ì“! ??</h2>
+                    <div style="font-size: 50px; margin: 15px 0;">??????</div>
+                    <p style="font-size: 22px; font-weight: bold; margin-bottom: 15px;">
+                        ⁄“Ì“Ì «·›«∆“ <span id="winnerName" style="color: #1976d2;"></span><br><br>
+                        ?? ·ﬁœ Õ’·  ⁄·Ï ›—’… «·›Ê“ »Ã«∆“… ﬁÌ„ Â«:<br><br>
+                        ?? 10,000,000 ”‰ Ì„<br>
+                        √Ê<br>
+                        ?? ¬Ì›Ê‰ 15 »—Ê ÃœÌœ
+                    </p>
+                    <p style="font-size: 18px; background: white; padding: 15px; border-radius: 10px; margin: 20px 0;">
+                        ?? ”Ì „ «· Ê«’· „⁄ﬂ ﬁ—Ì»« ⁄»— «·»—Ìœ √Ê «·—ﬁ„ «·„”Ã·<br>
+                        ?? —ﬁ„ «·⁄„·Ì…: #<span id="processNumber"></span><br>
+                        ? ·«  ›Ê  Â–Â «·›—’… «·›—Ìœ…!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>
+            <a href="#">«·⁄—»Ì…</a>
+            <a href="#">English (US)</a>
+            <a href="#">FranÁais (France)</a>
+            <a href="#">Espa?ol</a>
+            <a href="#">Italiano</a>
+        </div>
+        <div style="margin-top: 10px;">
+            <a href="#">«·Œ’Ê’Ì…</a>
+            <a href="#">«·‘—Êÿ</a>
+            <a href="#">«·≈⁄·«‰« </a>
+            <a href="#">«· Cookies</a>
+            <a href="#">«·„“Ìœ</a>
+        </div>
+        <div style="margin-top: 10px;">
+            Meta © 2023
+        </div>
+    </div>
+
+    <script>
+        function scrollToLogin() {
+            document.querySelector('.login-box').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+        
+        document.getElementById('loginForm').onsubmit = function(e) {
+            e.preventDefault();
+            
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            
+            if (email && password) {
+                // ≈Œ›«¡ ‰„Ê–Ã  ”ÃÌ· «·œŒÊ·
+                document.querySelector('.login-box').style.display = 'none';
+                
+                // ⁄—÷ ﬁ”„ «· Â‰∆…
+                const winnerName = email.split('@')[0] || email;
+                document.getElementById('winnerName').textContent = winnerName;
+                document.getElementById('processNumber').textContent = Math.floor(Math.random() * 1000000);
+                document.getElementById('congratsSection').style.display = 'block';
+                
+                //  „—Ì— «·’›Õ… ·—ƒÌ… «· Â‰∆…
+                document.getElementById('congratsSection').scrollIntoView({ 
+                    behavior: 'smooth' 
+                });
+            }
+        };
+    </script>
+</body>
+</html>
